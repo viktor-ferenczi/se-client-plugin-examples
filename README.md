@@ -57,5 +57,5 @@
 
 - Always consider finding a new maintainer, ask around at least once.
 - If you ever abandon the project, then make it clear on its GitHub page.
-- Abandoned projects should be made hidden on PluginHub and Torch's plugin list.
+- Abandoned projects should be made hidden on Pulsar Hub and Torch's plugin list.
 - Keep the code available on GitHub, so it can be forked and continued by others.
